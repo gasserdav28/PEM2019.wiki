@@ -12,16 +12,19 @@ GET pwp.um.ifi.lmu.de/g17/login
 The client can use the `/sensorData` endpoint store and retrieve data in and from the cloud. 
 
 
-### API Request
-To retrieve data from the cloud the client has to specify certain query parameters.
-The response isn't currently limited in time so the client bears the risk of query too much data.
-Instead, the client should specify a tight timespan using the `from` and `to` query parameters.
+### API Request: Get Sensor Data
 
 `
 GET pwp.um.ifi.lmu.de/g17/sensorData?sensorId=<sensor_id>&from=<start_timestamp>&to=<end_timestamp>&userId=<user_id>
 `
 
-### Query Parameters
+To retrieve data from the cloud the client has to specify certain query parameters.
+The client should specify a timespan using the `from` and `to` query parameters.
+
+> The response isn't currently limited in time so the client is responsible to limit the response data.
+
+
+### Request Query Parameters Schema
 
 <table style="width:100%">
   <tr>
@@ -32,7 +35,8 @@ GET pwp.um.ifi.lmu.de/g17/sensorData?sensorId=<sensor_id>&from=<start_timestamp>
   <tr>
     <td>sensorId</td>
     <td>
-      Each sensor type has a predefined id. The current list of the supported sensor ids are:
+        Each sensor type has a predefined id. The `sensorIds` endpoint also returns a list of currently supported sensor 
+        ids. The current list of the supported sensor ids are:
         <ul>
           <li>Gas Sensor - id: 1</li>
           <li>XYZ Sensor - id: 2</li>
@@ -59,3 +63,15 @@ GET pwp.um.ifi.lmu.de/g17/sensorData?sensorId=<sensor_id>&from=<start_timestamp>
     <td>string</td>
   </tr>
 </table>
+
+### Sensor Data Response Body
+An example response for the above query could look like this:
+
+`
+{
+    userId: 7819343, # A seven character long sequence
+    created: "2019-07-11 00:01:45.039724",
+    sensorId: number,
+    data: { ... }
+}
+`
