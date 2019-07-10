@@ -75,3 +75,85 @@ An example response for the above query could look like this:
     data: { ... }                               # Can be abitrary
 }
 ```
+
+## Add User Data (WIP - Soon to come)
+
+```
+POST pwp.um.ifi.lmu.de/g17/userdata
+```
+
+Current User Data Schema
+```
+{
+    userId: {
+        type: String,
+        unique: true
+    },
+    gender: String
+}
+```
+
+## Monitor Sleep Quality (WIP - Soon to come)
+
+```
+POST pwp.um.ifi.lmu.de/g17/sleepQuality
+```
+
+### Request Sleep Quality Schema
+<table>
+  <tr>
+    <th>Field Name</th>
+    <th>Description </th> 
+    <th>Type</th>
+  </tr>
+  <tr>
+    <td>value</td>
+    <td>Some Value</td> 
+    <td>Some Type</td>
+  </tr>
+  <tr>
+    <td>userID</td>
+    <td>The id of the client.</td> 
+    <td>string</td>
+  </tr>
+</table>
+
+
+## Login
+
+```
+POST pwp.um.ifi.lmu.de/g17/login
+```
+
+### Request Login Schema
+<table>
+  <tr>
+    <th>Field Name</th>
+    <th>Description </th> 
+    <th>Type</th>
+  </tr>
+  <tr>
+    <td>userID</td>
+    <td>The id of the client.</td> 
+    <td>string</td>
+  </tr>
+</table>
+
+### Response Body
+
+Success Code `200`.
+```
+{
+  success: true,
+  message: 'Authentication successful!',
+  token: token
+}
+```
+
+Failure
+```
+{
+  success: false,
+  message: 'UserID not found'
+}
+```
