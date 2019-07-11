@@ -5,7 +5,7 @@ The PEM2019 API allows smart devices to communicate with a backend and store as 
 Upon the first bootup, each client will request a unique identity token. This is done via the following request:
 
 `
-GET pwp.um.ifi.lmu.de/g17/login
+GET pwp.um.ifi.lmu.de/g17/registerDevice
 `
 
 ## Working with Sensor Data
