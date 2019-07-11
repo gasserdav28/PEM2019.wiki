@@ -22,7 +22,7 @@ An example request body could look like this:
 [{
     userId: "7819343",                            # A seven character long sequence
     timestamp: "2019-07-11 00:01:45.039724",      # The time this data was created
-    sensorId: 1,                                  # The id of the specific sensor type
+    sensorId: "1",                                  # The id of the specific sensor type
     data: { ... }                                 # Can be abitrary
 }]
 ```
