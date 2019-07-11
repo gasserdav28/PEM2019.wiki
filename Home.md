@@ -60,7 +60,7 @@ The client should specify a timespan using the `from` and `to` query parameters.
   <tr>
     <td>userId</td>
     <td>The user identity token that was assigned to the device when it first boot up.</td> 
-    <td>string</td>
+    <td>number</td>
   </tr>
 </table>
 
@@ -86,7 +86,7 @@ Current User Data Schema
 ```
 {
     userId: {
-        type: String,
+        type: number,
         unique: true
     },
     gender: String
@@ -114,7 +114,7 @@ POST pwp.um.ifi.lmu.de/g17/sleepQuality
   <tr>
     <td>userID</td>
     <td>The id of the client.</td> 
-    <td>string</td>
+    <td>number</td>
   </tr>
 </table>
 
@@ -135,7 +135,7 @@ POST pwp.um.ifi.lmu.de/g17/login
   <tr>
     <td>userID</td>
     <td>The id of the client.</td> 
-    <td>string</td>
+    <td>number</td>
   </tr>
 </table>
 
