@@ -12,8 +12,9 @@ GET pwp.um.ifi.lmu.de/g17/registerDevice
 The client can use the `/sensorData` endpoint store and retrieve data. 
 
 ### API Request: Send Sensor Data
+`
 POST https://pwp.um.ifi.lmu.de/g17/sensorData
-
+`
 #### Sensor Data Request Body
 An example request body could look like this:
 
