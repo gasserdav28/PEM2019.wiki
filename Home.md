@@ -26,7 +26,8 @@ An example request body could look like this:
     "data": {
        "value": 0.0002
     }                                 
-}]
+},
+{...}]
 ```
 
 ### API Request: Get Sensor Data
