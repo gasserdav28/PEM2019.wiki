@@ -181,7 +181,6 @@ Success Code `200`.
 Failure
 ```
 {
-  success: false,
-  message: 'UserID not found'
+  error: 'UserID not found | UserID empty'
 }
 ```
