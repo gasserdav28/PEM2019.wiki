@@ -24,7 +24,7 @@ An example request body could look like this:
     "timestamp": "2019-07-11 00:01:45.039724",      # The time this data was created
     "sensorId": "1",                                # The id of the specific sensor type
     "data": {
-       "value": 0.0002
+       "value": 0.0002                              # value = name of value, eg "temperature"
     }                                 
 },
 {...}]
@@ -92,6 +92,12 @@ An example response for the above query could look like this:
     sensorId: "1",                                # The id of the specific sensor type
     data: { ... }                               # Can be abitrary
 }
+```
+
+see all SensorIds: 
+
+```
+GET pwp.um.ifi.lmu.de/g17/sensorData/sensorIds
 ```
 
 ## Add User Data (WIP - Soon to come)
