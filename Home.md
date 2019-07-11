@@ -32,6 +32,12 @@ An example request body could look like this:
 
 ### API Request: Get Sensor Data
 
+Get all SensorIds: 
+
+```
+GET pwp.um.ifi.lmu.de/g17/sensorData/sensorIds
+```
+
 `
 GET pwp.um.ifi.lmu.de/g17/sensorData?sensorId=<sensor_id>&from=<start_timestamp>&to=<end_timestamp>&userId=<user_id>
 `
@@ -63,7 +69,7 @@ The client should specify a timespan using the `from` and `to` query parameters.
           <li>XYZ Sensor - id: 5</li>
         </ul>
     </td> 
-    <td>number</td>
+    <td>String</td>
   </tr>
   <tr>
     <td>from</td>
@@ -94,11 +100,7 @@ An example response for the above query could look like this:
 }
 ```
 
-see all SensorIds: 
 
-```
-GET pwp.um.ifi.lmu.de/g17/sensorData/sensorIds
-```
 
 ## Add User Data (WIP - Soon to come)
 
