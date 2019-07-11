@@ -62,11 +62,13 @@ The client should specify a timespan using the `from` and `to` query parameters.
         Each sensor type has a predefined id. The `sensorIds` endpoint also returns a list of currently supported sensor 
         ids. The current list of the supported sensor ids are:
         <ul>
-          <li>Gas Sensor - id: 1</li>
-          <li>XYZ Sensor - id: 2</li>
-          <li>XYZ Sensor - id: 3</li>
-          <li>XYZ Sensor - id: 4</li>
-          <li>XYZ Sensor - id: 5</li>
+          <li>Bewegungssensor - id: 1</li>
+          <li>Geraeuschsensor - id: 2</li>
+          <li>Temperatur, Luftfeuchtigkeit Sensor - id: 3</li>
+          <li>eCO2 TVOC SGP30 Sensor - id: 4</li>
+          <li>Licht Sensor - id: 5</li>
+          <li>Button 1 - id: 6</li>
+          <li>Button 2 - id: 7</li>
         </ul>
     </td> 
     <td>String</td>
