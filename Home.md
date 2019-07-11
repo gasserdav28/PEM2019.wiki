@@ -178,7 +178,7 @@ Success Code `200`.
 }
 ```
 
-Failure
+Failure Code 403
 ```
 {
   error: 'UserID not found | UserID empty'
