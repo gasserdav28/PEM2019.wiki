@@ -14,7 +14,7 @@ The client can use the `/sensorData` endpoint store and retrieve data.
 ### API Request: Send Sensor Data
 POST https://pwp.um.ifi.lmu.de/g17/sensorData
 
-## Sensor Data Request Body
+#### Sensor Data Request Body
 An example response for the above query could look like this:
 
 ```
