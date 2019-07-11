@@ -9,8 +9,23 @@ GET pwp.um.ifi.lmu.de/g17/registerDevice
 `
 
 ## Working with Sensor Data
-The client can use the `/sensorData` endpoint store and retrieve data in and from the cloud. 
+The client can use the `/sensorData` endpoint store and retrieve data. 
 
+### API Request: Send Sensor Data
+POST https://pwp.um.ifi.lmu.de/g17/sensorData
+
+Request Body:
+### Sensor Data Response Body
+An example response for the above query could look like this:
+
+```
+[{
+    userId: "7819343",                            # A seven character long sequence
+    timestamp: "2019-07-11 00:01:45.039724",      # The time this data was created
+    sensorId: 1,                                  # The id of the specific sensor type
+    data: { ... }                                 # Can be abitrary
+}]
+```
 
 ### API Request: Get Sensor Data
 
