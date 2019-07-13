@@ -93,13 +93,23 @@ The client should specify a timespan using the `from` and `to` query parameters.
 ### Sensor Data Response Body
 An example response for the above query could look like this:
 
+> Note: the response will be an array of sensor readings.
+
 ```
-{
+[
+  {
     userId: "7819343",                            # A seven character long sequence
     timestamp: "2019-07-11 00:01:45.039724",      # The time this entry was created
     sensorId: "1",                                # The id of the specific sensor type
-    data: { ... }                               # Can be abitrary
-}
+    data: { ... }                                 # Can be abitrary
+  },
+  {
+    userId: "7819343",                            # A seven character long sequence
+    timestamp: "2019-07-12 13:01:45.039724",      # The time this entry was created
+    sensorId: "1",                                # The id of the specific sensor type
+    data: { ... }                                 # Can be abitrary
+  }
+]
 ```
 
 
